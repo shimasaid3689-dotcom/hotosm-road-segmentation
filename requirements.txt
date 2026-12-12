@@ -1,0 +1,6 @@
+torch
+segmentation-models-pytorch
+shapely
+numpy
+pillow
+scipy
